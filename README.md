@@ -18,7 +18,6 @@ Passionate about transforming data into meaningful insights and building intelli
 ---
 
 ## 🛠️ Technical Skills
-## 🛠️ Technical Skills
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -66,7 +65,8 @@ Passionate about transforming data into meaningful insights and building intelli
 
 ## 🤝 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile here.
+- LinkedIn: [Monisha S](https://www.linkedin.com/in/monisha-s-ab5093385/)
+
 
 ---
 
